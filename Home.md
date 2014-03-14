@@ -17,7 +17,7 @@ What you should know about BIMserver when you start a hackathon:
 - more info about the Interface(s) is available on https://github.com/opensourceBIM/BIMserver/wiki/Service-Interfaces 
 - It does not have a GUI (use bimvie.ws for that our build your own)  
 - It is based on plug-ins. Import/export/merging/compare/etc. are all plugins. Put the .jar file from the plugin in the 'plugins' directory and restart.  
-- Make sure you read the system requirements. You need 64bit java, enough RAM memory and when you run tomcat one of the latest versions that support websockets: https://github.com/opensourceBIM/BIMserver/wiki/Requirements-1.3  
+- Make sure you read the system requirements. You need 64bit java (double check that please!), if you want the advanced features install the JDK, free enough RAM memory and when you run tomcat one of the latest versions that support websockets: https://github.com/opensourceBIM/BIMserver/wiki/Requirements-1.3  
 
 Official documentation on https://github.com/opensourceBIM/BIMserver/wiki
 
