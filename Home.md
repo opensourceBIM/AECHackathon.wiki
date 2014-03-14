@@ -31,6 +31,7 @@ The BCF forum also used BIM Surfer, so you can use their implementation as a che
 # IfcOpenShell
 IfcOpenShell uses Open CASCADE (the Open CASCADE Community Edition) internally to convert the implicit geometry in IFC files into explicit geometry that any software CAD or modelling package can understand. It is a plugin in BIMserver to render triangles (that are stored in the BIMserver database).
 The sourcecode from IfcOpenShell is not on github, but on https://svn.code.sf.net/p/ifcopenshell/svn/trunk  
+Find the .jar plugin for BIMserver on www.ifcopenshell.org. Put the jar file in the 'plugins' directory of your BIMserver system (you might want to restart BIMserver just to be sure).
     
 # BCF server and forum
 ## BCF server
@@ -44,7 +45,8 @@ This project started even less then a couple of weeks ago so is not stable yet.
 # bimvie.ws
 GUI for BIMserver (actually for BIMSie compliant services).  
 Created in html and javascript but also available as .jar plugin to use as plugin in BIMserver.
-- When you run bimserver and this tool on localhost, beware of the security issues when trying to connect. 
+When you run bimserver and this tool on localhost, beware of the security issues when trying to connect. 
+When you want to use it as a plugin for BIMserver, download the .jar file from https://github.com/opensourceBIM/bimvie.ws/releases and put the jar file in the bimserver 'plugins' folder (you might want to restart BIMserver just to be sure).
 
 # COBie plugins
 Plugin for BIMserver to import/export from and to COBie. 
