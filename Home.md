@@ -9,7 +9,10 @@ We develop in Eclipse. Most of the tools work best in eclipse. Read the wiki pag
   
 # BIMserver  
 Database for IFC data. Our most known product. Well documented on http://wiki.bimserver.org and www.bimserver.org  
-What you should know about BIMserver:   
+On the break of the AEC Hackathon 1.1 we created a RC5 build. You can find it here: https://github.com/opensourceBIM/BIMserver/releases/tag/1.3.0-RC6-2014-03-14
+It is the latest, but not very well tested, so bare with us. We really do advice to use the source when you start hacking though. 
+
+What you should know about BIMserver when you start a hackathon:   
 - find the API on http://yourbimserverlocation/admin/console.html. 
 - more info about the Interface(s) is available on https://github.com/opensourceBIM/BIMserver/wiki/Service-Interfaces 
 - It does not have a GUI (use bimvie.ws for that our build your own)  
