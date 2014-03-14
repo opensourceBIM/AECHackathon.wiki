@@ -2,14 +2,16 @@ The AEC Hackathon just announced an 'open source BIM' category.
 On this page we'll try to explain as much as possible about our tools.  
 ### Most of our tools are listed on https://github.com/opensourceBIM/  
 
-### Support (or the lack of support...)  
 If you can't find your answers, feel free to search the forum: http://support.opensourcebim.org/   
 There won't be many answers in a weekend, but maybe your question is already answered before...   
+
+We develop in Eclipse. Most of the tools work best in eclipse. Read the wiki page from BIMserver how to setup your workspace:  https://github.com/opensourceBIM/BIMserver/wiki/Eclipse Read it till the end please... on the end of the page is also valuable information. 
   
 # BIMserver  
 Database for IFC data. Our most known product. Well documented on http://wiki.bimserver.org and www.bimserver.org  
 What you should know about BIMserver:   
 - find the API on http://yourbimserverlocation/admin/console.html. 
+- more info about the Interface(s) is available on https://github.com/opensourceBIM/BIMserver/wiki/Service-Interfaces 
 - It does not have a GUI (use bimvie.ws for that our build your own)  
 - It is based on plug-ins. Import/export/merging/compare/etc. are all plugins. Put the .jar file from the plugin in the 'plugins' directory and restart.  
 - Make sure you read the system requirements. You need 64bit java, enough RAM memory and when you run tomcat one of the latest versions that support websockets: https://github.com/opensourceBIM/BIMserver/wiki/Requirements-1.3  
