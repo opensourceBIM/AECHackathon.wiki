@@ -1,6 +1,8 @@
 The AEC Hackathon just announced an 'open source BIM' category.  
 On this page we'll try to explain as much as possible about our tools.  
-  
+### Most of our tools are listed on https://github.com/opensourceBIM/  
+
+### Support (or the lack of support...)  
 If you can't find your answers, feel free to search the forum: http://support.opensourcebim.org/   
 There won't be many answers in a weekend, but maybe your question is already answered before...   
   
@@ -35,4 +37,11 @@ This project started even less then a couple of weeks ago so is not stable yet.
 # bimvie.ws
 GUI for BIMserver (actually for BIMSie compliant services).  
 Created in html and javascript but also available as .jar plugin to use as plugin in BIMserver.
-- When you run bimserver and this tool on localhost, beware of the security issues when trying to connect.  
+- When you run bimserver and this tool on localhost, beware of the security issues when trying to connect. 
+
+# COBie plugins
+Plugin for BIMserver to import/export from and to COBie. 
+
+# Other
+See https://github.com/opensourceBIM/ for all other projects. Some are experimental, some are deprecated. Feel free to swing them back alive again...
+ 
