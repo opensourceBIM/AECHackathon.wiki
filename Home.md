@@ -20,8 +20,10 @@ Tip: The easiest way to create something cool is to write an 'internal service' 
   
 # BIM Surfer
 WebGL viewer in javascript, based on SceneJS.  
-Used to be a single application, but is recently rewritten to act as a module in your own application. The API is not very well documented yet and there is only one example so far. However, if you understand javascript you can probably understand the interface.  
+Used to be a single application, but is recently rewritten to act as a module in your own application. The API is not very well documented yet and there is only one example so far. However, if you understand javascript you can probably understand the interface. 
+The BCF forum also used BIM Surfer, so you can use their implementation as a cheat sheet: https://github.com/opensourceBIM/BimConsiderationForum-BcfServer/blob/master/consideration-forum/js/bimsurfer.js
 - When you run bimserver and this tool on localhost, beware of the security issues when trying to connect.  
+- don't spend too much time on improving panning, zooming, etc. The SceneJS team (Lindsay Kay) is dedicated to that part. 
 
 # IfcOpenShell
 IfcOpenShell uses Open CASCADE (the Open CASCADE Community Edition) internally to convert the implicit geometry in IFC files into explicit geometry that any software CAD or modelling package can understand. It is a plugin in BIMserver to render triangles (that are stored in the BIMserver database).
