@@ -7,6 +7,12 @@ If you can't find your answers, feel free to search the forum: http://support.op
 There won't be many answers in a weekend, but maybe your question is already answered before...   
 
 We develop in Eclipse. Most of the tools work best in eclipse. Read the wiki page from BIMserver how to setup your workspace:  https://github.com/opensourceBIM/BIMserver/wiki/Eclipse Read it till the end please... on the end of the page is also valuable information. 
+
+# AEC Hackathon presentations
+See the recorded presentations during the AEC Hackathon (10.00 am) here:
+- Introduction to open source BIM tools: https://www.youtube.com/watch?v=S-XxpOm7bP0&hd=1
+- Federated BIM concept: https://www.youtube.com/watch?v=09A2oy3sxOo&hd=1
+- BIMserver 'out of the box': processing
   
 # BIMserver  
 Database for IFC data. Our most known product. Well documented on http://wiki.bimserver.org and www.bimserver.org  
