@@ -1,6 +1,7 @@
 The AEC Hackathon just announced an 'open source BIM' category.  
 On this page we'll try to explain as much as possible about our tools.  
 ### Most of our tools are listed on https://github.com/opensourceBIM/  
+Get an introduction/overview in this video: https://www.youtube.com/watch?v=S-XxpOm7bP0
 
 If you can't find your answers, feel free to search the forum: http://support.opensourcebim.org/   
 There won't be many answers in a weekend, but maybe your question is already answered before...   
