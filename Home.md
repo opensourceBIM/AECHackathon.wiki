@@ -15,6 +15,7 @@ It is the latest, but not very well tested, so bare with us. We really do advice
 What you should know about BIMserver when you start a hackathon:   
 - find the API on http://yourbimserverlocation/admin/console.html. 
 - more info about the Interface(s) is available on https://github.com/opensourceBIM/BIMserver/wiki/Service-Interfaces 
+- A popular hack is to change the model on the server. We have 'low level calls' for that in the interface. Documented on https://github.com/opensourceBIM/BIMserver/wiki/Low-Level-Calls, and compliant with the Bimsie1LowLevelInterface part of BIMSie http://bimsie.openbimstandards.org
 - It does not have a GUI (use bimvie.ws for that our build your own)  
 - It is based on plug-ins. Import/export/merging/compare/etc. are all plugins. Put the .jar file from the plugin in the 'plugins' directory and restart.  
 - Make sure you read the system requirements. You need 64bit java (double check that please!), if you want the advanced features install the JDK, free enough RAM memory and when you run tomcat one of the latest versions that support websockets: https://github.com/opensourceBIM/BIMserver/wiki/Requirements-1.3  
@@ -22,6 +23,7 @@ What you should know about BIMserver when you start a hackathon:
 Official documentation on https://github.com/opensourceBIM/BIMserver/wiki
 
 Tip: The easiest way to create something cool is to write an 'internal service' plugin in BIMserver. Internal services can be configured to be 'triggered' every time a new revision is checked into bimserver. They are just java code so very flexible. There are some examples under ['Tools' in our codebase](https://github.com/opensourceBIM/BIMserver/tree/master/Tools) but also projects like [IfcValidator](https://github.com/opensourceBIM/IfcValidator) and [statsbygg validator](https://github.com/opensourceBIM/StatsbyggValidator) are internal plugins (although the last two are not maintained for months so might nog work :S)
+Related info about internal and remote services is available in our video about the 'Federated BIM' concept: https://www.youtube.com/watch?v=09A2oy3sxOo
   
 # BIM Surfer
 WebGL viewer in javascript, based on SceneJS.  
