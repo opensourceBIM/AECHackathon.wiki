@@ -13,6 +13,8 @@ See the recorded presentations during the AEC Hackathon (10.00 am) here:
 - Introduction to open source BIM tools: https://www.youtube.com/watch?v=S-XxpOm7bP0&hd=1 ([Slides on slideshare](http://www.slideshare.net/berlotti/20140315-opensourcebim))
 - Federated BIM concept: https://www.youtube.com/watch?v=09A2oy3sxOo&hd=1 ([Slides on slideshare](http://www.slideshare.net/berlotti/federated-bim-and-bimsie))
 - BIMserver 'out of the box': https://www.youtube.com/watch?v=z6RwReXLFhU&hd=1
+
+For additional questions, contact the presenter on skypeID 'berlotti' or twitter @berlotti  
   
 # BIMserver  
 Database for IFC data. Our most known product. Well documented on http://wiki.bimserver.org and www.bimserver.org  
