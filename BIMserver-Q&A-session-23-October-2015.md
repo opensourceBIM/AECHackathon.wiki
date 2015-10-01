@@ -15,4 +15,5 @@ There will be coffee, wifi and since we are at the DDSS group probably a nice op
 * Léon van Berlo; leon.vanberlo@tno.nl; how to use the new bimvie.ws 
 * Stijn van Schaijk; stijnvs@hotmail.com; how to write my own internal service
 * Jakob Beetz; j.beetz@tue.nl; how to use the IFC2RDF plugin to generate ifcOWL
+* Thomas Krijnen; t.f.lastname@tue.nl; all of the above!
 * your name here
