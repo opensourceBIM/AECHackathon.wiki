@@ -8,6 +8,7 @@ When you plan to attend, please put your name, e-mail and summary of your questi
 When you don't have a github account or don't understand how to edit this wiki, it's probably better not to attend.
 
 There will be coffee, wifi and since we are at the DDSS group most likely a nice open atmosphere with lots of smart people walking around.
+Talking about lots of smart people walking around. This event is part of the openBIMweek. Have a look at www.openbimweek.org for other events.
 
 ***
 
