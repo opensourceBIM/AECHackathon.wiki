@@ -1,4 +1,4 @@
-In the afternoon of Friday October 23 there will be a BIMserver (or actually open source BIM) Q&A Session in Eindhoven. This is the afternoon before the AEC Hackathon (www.aechack.nl) starts. 
+.In the afternoon of Friday October 23 there will be a BIMserver (or actually open source BIM) Q&A Session in Eindhoven. This is the afternoon before the AEC Hackathon (www.aechack.nl) starts. 
 Location of both events will be at the Eindhoven university of technology in Eindhoven, the Netherlands.
 
 Goal of the session is the steer everyone with questions in the right direction for a solution. We won't do the programming for you, but will help you when you are stuck, don't know the next step, or don't know where to start. In a way it is the same as the BIMserver breakfast events we did years ago. But this time you don't have to get up so damn early.
