@@ -17,4 +17,4 @@ Talking about lots of smart people walking around. This event is part of the ope
 * Stijn van Schaijk; stijnvanschaijk@gmail.com; how to write my own internal service
 * Jakob Beetz; j.beetz.removethis@tue.nl; how to use the IFC2RDF plugin to generate ifcOWL
 * Thomas Krijnen; t.f.lastname@tue.nl; all of the above!
-* your name here
+* Andrew Warren Bailey; andrew@awbconsult.com; General interest in how BIMserver works with IFC, BCF, COBie, and other standards. Based in New York, NY.
