@@ -14,7 +14,7 @@ Talking about lots of smart people walking around. This event is part of the ope
 
 # Name; e-mail; question
 * Léon van Berlo; leon.vanberlo.removethis@tno.nl; how to use the new bimvie.ws 
-* Stijn van Schaijk; stijnvs.removethis@hotmail.com; how to write my own internal service
+* Stijn van Schaijk; stijnvanschaijk@gmail.com; how to write my own internal service
 * Jakob Beetz; j.beetz.removethis@tue.nl; how to use the IFC2RDF plugin to generate ifcOWL
 * Thomas Krijnen; t.f.lastname@tue.nl; all of the above!
 * your name here
