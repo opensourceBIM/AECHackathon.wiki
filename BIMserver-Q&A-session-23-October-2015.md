@@ -19,3 +19,4 @@ Talking about lots of smart people walking around. This event is part of the ope
 * Jakob Beetz; j.beetz.removethis@tue.nl; how to use the IFC2RDF plugin to generate ifcOWL
 * Thomas Krijnen; t.f.lastname@tue.nl; all of the above!
 * Andrew Warren Bailey; andrew@awbconsult.com; General interest in how BIMserver works with IFC, BCF, COBie, and other standards. Based in New York, NY.
+* Christoph Helmings; christoph.helmings@gmail.com; how to properly use the query engine
