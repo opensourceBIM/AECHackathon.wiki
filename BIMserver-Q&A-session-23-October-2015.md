@@ -22,3 +22,4 @@ Oh, and yes... it's free.
 * Thomas Krijnen; t.f.lastname@tue.nl; all of the above!
 * Andrew Warren Bailey; andrew@awbconsult.com; General interest in how BIMserver works with IFC, BCF, COBie, and other standards. Based in New York, NY.
 * Christoph Helmings; christoph.helmings@gmail.com; how to properly use the query engine
+* Marc Dankers: marc@dankersslimmerbouwen.nl; interested in automating model checking through BIMserver plugins
