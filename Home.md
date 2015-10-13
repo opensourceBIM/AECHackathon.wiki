@@ -27,7 +27,7 @@ What you should know about BIMserver when you start hacking:
 
 Official documentation on https://github.com/opensourceBIM/BIMserver/wiki
 
-Tip: The easiest way to create something cool is to write an 'internal service' plugin in BIMserver. Internal services can be configured to be 'triggered' every time a new revision is checked into bimserver. They are just java code so very flexible. There are some examples under ['Tools' in our codebase](https://github.com/opensourceBIM/BIMserver/tree/master/Tools) but also projects like [IfcValidator](https://github.com/opensourceBIM/IfcValidator) and [statsbygg validator](https://github.com/opensourceBIM/StatsbyggValidator) are internal plugins (although the last two are not maintained for months so might nog work :S)
+Tip: The easiest way to create something cool is to write an 'internal service' plugin in BIMserver. Internal services can be configured to be 'triggered' every time a new revision is checked into bimserver. They are just java code so very flexible. There are some examples under ['Tools' in our codebase](https://github.com/opensourceBIM/BIMserver/tree/master/Tools).
 Related info about internal and remote services is available in our video about the 'Federated BIM' concept: https://www.youtube.com/watch?v=09A2oy3sxOo This concept is now called 'BIM Bots'.
   
 # BIM Surfer
@@ -64,7 +64,7 @@ There is almost no documentation, just this comment about installation: https://
 
 # COBie plugins
 Plugin for BIMserver to import/export from and to COBie. 
-Not sure this runs on the latest version (this code is maintained by a seperate team), but find the code (and make sure to read the readme.txt file) on https://github.com/opensourceBIM/COBie-plugins
+Very well documented on https://github.com/opensourceBIM/COBie-plugins/releases and the eBook http://www.lulu.com/shop/chris-bogen-and-e-william-east/cobie-plugin-for-bimserver-a-quick-start-guide/ebook/product-22300824.html
 
 # Other
 See https://github.com/opensourceBIM/ for all other projects. Some are experimental, some are deprecated. Feel free to swing them back alive again...
