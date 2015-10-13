@@ -10,10 +10,9 @@ We develop using Eclipse. Most of the tools work best in eclipse. Read the wiki 
 # Introduction presentations
 See the recorded presentations during the AEC Hackathon 1.1 (March 2014) here:
 - Introduction to open source BIM tools: https://www.youtube.com/watch?v=S-XxpOm7bP0&hd=1 ([Slides on slideshare](http://www.slideshare.net/berlotti/20140315-opensourcebim))
-- Federated BIM concept: https://www.youtube.com/watch?v=09A2oy3sxOo&hd=1 ([Slides on slideshare](http://www.slideshare.net/berlotti/federated-bim-and-bimsie))
+- Federated BIM concept (also know as 'BIM Bots'): https://www.youtube.com/watch?v=09A2oy3sxOo&hd=1 ([Slides on slideshare](http://www.slideshare.net/berlotti/federated-bim-and-bimsie))
 - BIMserver 'out of the box': https://www.youtube.com/watch?v=z6RwReXLFhU&hd=1
 
-For additional questions, contact the presenter on skypeID 'berlotti' or twitter [@berlotti](http://twitter.com/berlotti)  
   
 # BIMserver  
 Database for IFC data. Our most known product. Well documented on http://wiki.bimserver.org and www.bimserver.org  
@@ -23,42 +22,38 @@ What you should know about BIMserver when you start hacking:
 - more info about the Interface(s) is available on https://github.com/opensourceBIM/BIMserver/wiki/Service-Interfaces 
 - A popular hack is to change the model on the server. We have 'low level calls' for that in the interface. Documented on https://github.com/opensourceBIM/BIMserver/wiki/Low-Level-Calls, and compliant with the Bimsie1LowLevelInterface part of BIMSie http://bimsie.openbimstandards.org
 - It does not have a GUI (use bimvie.ws for that our build your own)  
-- It is based on plug-ins. Import/export (we call them 'deserializers' and 'serializers') merging, compare, etc. are all plugins. Put the .jar file from the plugin in the 'plugins' directory and restart.  
-- Make sure you read the system requirements. You need 64bit java (double check that please!), if you want the advanced features install the JDK, free enough RAM memory and when you run tomcat one of the latest versions that support websockets: https://github.com/opensourceBIM/BIMserver/wiki/Requirements-1.3  
+- It is based on plug-ins. Import/export (we call them 'deserializers' and 'serializers') merging, compare, etc. are all plugins. Put the .jar file from the plugin in the 'plugins' directory and restart. **When you are in a hackathon you probably want to build an 'internal service'** (even when you think you want to use a query plugin).
+- Make sure you read the system requirements. You need 64bit java (double check that please!), if you want the advanced features install the JDK, free enough RAM memory and when you run tomcat one of the latest versions that support websockets: https://github.com/opensourceBIM/BIMserver/wiki/Requirements-1.4---2015-09-12
 
 Official documentation on https://github.com/opensourceBIM/BIMserver/wiki
 
 Tip: The easiest way to create something cool is to write an 'internal service' plugin in BIMserver. Internal services can be configured to be 'triggered' every time a new revision is checked into bimserver. They are just java code so very flexible. There are some examples under ['Tools' in our codebase](https://github.com/opensourceBIM/BIMserver/tree/master/Tools) but also projects like [IfcValidator](https://github.com/opensourceBIM/IfcValidator) and [statsbygg validator](https://github.com/opensourceBIM/StatsbyggValidator) are internal plugins (although the last two are not maintained for months so might nog work :S)
-Related info about internal and remote services is available in our video about the 'Federated BIM' concept: https://www.youtube.com/watch?v=09A2oy3sxOo
+Related info about internal and remote services is available in our video about the 'Federated BIM' concept: https://www.youtube.com/watch?v=09A2oy3sxOo This concept is now called 'BIM Bots'.
   
 # BIM Surfer
 WebGL viewer in javascript, based on SceneJS.  
-Used to be a single application, but is recently rewritten to act as a module in your own application. The API is not very well documented yet and there is only one example so far. However, if you understand javascript you can probably understand the interface. 
-The BCF forum and bimvie.ws also use BIM Surfer, so you can use their implementation as a cheat sheet: https://github.com/opensourceBIM/BimConsiderationForum-BcfServer/
+Used to be a single application, but is rewritten several times to act as a module in your own application. The API is not very well documented yet and there is only one example so far. However, if you understand javascript you can probably understand the interface. 
+The BCF forum and bimvie.ws also use BIM Surfer, so you can use their implementation as a cheat sheet: https://github.com/opensourceBIM/BCF-Forum
 - When you run bimserver and this tool on localhost, beware of the security issues when trying to connect.  
   
 Documentation is very poor in the readme on: https://github.com/opensourceBIM/BIMsurfer/blob/master/README.markdown  
   
 # IfcOpenShell
-IfcOpenShell uses Open CASCADE (the Open CASCADE Community Edition) internally to convert the implicit geometry in IFC files into explicit geometry that any software CAD or modelling package can understand. It is a plugin in BIMserver to render triangles (that are stored in the BIMserver database).
-The sourcecode from IfcOpenShell is not on github, but on https://svn.code.sf.net/p/ifcopenshell/svn/trunk  
+IfcOpenShell uses Open CASCADE (the Open CASCADE Community Edition) internally to convert the implicit geometry in IFC files into explicit geometry that any software CAD or modelling package can understand. 
+It is probably the best render engine out there at the moment. 
+You can use it stand alone, or as plugin in BIMserver to render triangles (that are stored in the BIMserver database). Have a look at the python stuff as well. This is very popular. 
+The sourcecode from IfcOpenShell is also on github: https://github.com/IfcOpenShell/IfcOpenShell  
 Find the .jar plugin for BIMserver on www.ifcopenshell.org. Put the jar file in the 'plugins' directory of your BIMserver system (you might want to restart BIMserver just to be sure).   
   
-Documentation is on: http://ifcopenshell.org/bimserver.html  
+Documentation is on http://ifcopenshell.org and http://ifcopenshell.org/bimserver.html  
     
-# BCF server and forum
-## BCF server
-BCF server is a [wordpress](http://wordpress.org) plugin writen in PHP. Find the source on https://github.com/opensourceBIM/BimConsiderationForum-BcfServer/tree/master/bim-bcf-management When you install wordpress you can use this plugin to turn your installation into a BCF server. Based on the BCF 2.0 standard.  
+# BCF forum
+BCF Forum is a [wordpress](http://wordpress.org) plugin written in PHP. Find the source on https://github.com/opensourceBIM/BCF-Forum and the releases on https://github.com/opensourceBIM/BCF-Forum/releases
+When you install wordpress you can use this plugin to turn your installation into a BCF server. Based on the BCF 2.0 standard.  
 BCF topics will be stored in the wordpress database.  Under wp-admin you can configure the 'extensions.xsd' options. Viewing op topics and uploading zip files are supported, but complex operations are not yet implemented.  
-This project only started a couple of weeks ago so is not stable yet. 
-Find the documentation on https://github.com/opensourceBIM/BimConsiderationForum-BcfServer/wiki/BCF-server  
+Find the documentation on https://github.com/opensourceBIM/BCF-Forum/wiki/BCF-Forum
    
-## Forum
-The forum is a html/javascript application that connects to the BCF server. It uses BIM Surfer and BIMserver on the background. Find it on https://github.com/opensourceBIM/BimConsiderationForum-BcfServer/tree/master/consideration-forum  
-
-There are some dependencies in this project, so read the documentation about that. Find the documentation on https://github.com/opensourceBIM/BimConsiderationForum-BcfServer/wiki/forum     
-
-At this moment Bastiaan is working to integrate the BCF Forum into the Wordpress server plugin, so this will be an integrated plugin. Please be aware of that when you start a hack.
+The forum has a html/javascript application build in that connects to a BIMserver and the BCF data. You have to configure the link to your BIMserver to get it working.
   
 # bimvie.ws
 GUI for BIMserver (actually for BIMSie compliant services).  
