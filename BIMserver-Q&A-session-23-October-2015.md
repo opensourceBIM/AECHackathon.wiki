@@ -24,3 +24,4 @@ Oh, and yes... it's free.
 * Christoph Helmings; christoph.helmings@gmail.com; how to properly use the query engine
 * Marc Dankers: marc@dankersslimmerbouwen.nl; interested in automating model checking through BIMserver plugins
 * Ruben de Laat; ruben@logic-labs.nl; how can I install BIMserver on my iPhone?
+* Mohamad Alamili; mohamad@sysunite.com; meeting any participants of the AECHack the following day
