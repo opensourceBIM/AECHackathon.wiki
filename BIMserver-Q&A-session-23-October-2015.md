@@ -26,3 +26,4 @@ Oh, and yes... it's free.
 * Ruben de Laat; ruben@logic-labs.nl; how can I install BIMserver on my iPhone?
 * Mohamad Alamili; mohamad@sysunite.com; meeting any participants of the AECHack the following day
 * Rick Klooster; rick@futureinsight.nl; how to really apply BIM server & related tools to setup an city wide BIM ecosystem tightly related to a 3D city model which is being showed in WebGL using the Cesium framework.
+* Jakko Heinen; jakkoheinen@gmail.com; How to use an ifcviewer as a dialog in your code.
