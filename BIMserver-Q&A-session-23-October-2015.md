@@ -1,6 +1,7 @@
 
 ### GOAL
 Goal of the session is to steer everyone with questions in the right direction for a solution. We won't do the programming for you, but will help you when you are stuck, don't know the next step, or don't know where to start. 
+
 Just to be clear: **there will be nó presentations**. Show us your problem on your laptop and we'll go from there.
 In a way it is the same as the BIMserver breakfast events we did years ago. But this time you don't have to get up so damn early.
 
