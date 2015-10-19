@@ -25,3 +25,4 @@ Oh, and yes... it's free.
 * Marc Dankers: marc@dankersslimmerbouwen.nl; interested in automating model checking through BIMserver plugins
 * Ruben de Laat; ruben@logic-labs.nl; how can I install BIMserver on my iPhone?
 * Mohamad Alamili; mohamad@sysunite.com; meeting any participants of the AECHack the following day
+* Rick Klooster; rick@futureinsight.nl; how to really apply BIM server & related tools 2 setup an city wide BIM ecosystem tightly related to a 3D city model which is being showed in WebGL using the Cesium framework.
