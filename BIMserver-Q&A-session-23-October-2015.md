@@ -1,3 +1,4 @@
+In the afternoon of Friday October 23 there will be a BIMserver (or actually open source BIM) Q&A Session in Eindhoven. This is the afternoon before the start of the AEC Hackathon (www.aechack.nl). 
 
 ### GOAL
 Goal of the session is to steer everyone with questions in the right direction for a solution. We won't do the programming for you, but will help you when you are stuck, don't know the next step, or don't know where to start. 
@@ -21,8 +22,7 @@ When you plan to attend, please put your name, e-mail and summary of your questi
 When you don't have a github account or don't understand how to edit this wiki, it's probably better not to attend.
 
 ### Context
-In the afternoon of Friday October 23 there will be a BIMserver (or actually open source BIM) Q&A Session in Eindhoven. This is the afternoon before the start of the AEC Hackathon (www.aechack.nl). 
-There will be coffee, wifi and since we are at the DDSS group most likely a nice open atmosphere with lots of smart people walking around.
+There will be coffee, wifi and since we are at the ISBE group most likely a nice open atmosphere with lots of smart people walking around.
 Talking about lots of smart people walking around. This event is part of the openBIMweek. Have a look at www.openbimweek.org for other events.
 
 Oh, and yes... it's free. 
