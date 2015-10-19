@@ -5,9 +5,10 @@ Just to be clear: **there will be nó presentations**. Show us your problem on y
 In a way it is the same as the BIMserver breakfast events we did years ago. But this time you don't have to get up so damn early.
 
 ### Location
-Eindhoven university of technology, the Netherlands
-Vertigo Building (the green one)
-Floor 9
+* Eindhoven university of technology, the Netherlands
+* Vertigo Building (the green one)
+* Floor 9
+We are guests at the "[Information Systems in the Built Environment](https://www.isbe.tue.nl/)" group.
 When you come out of the elevators, take the right door. After going through that door you see the coffee machine and a big orange coach on the right side. This is where we meet.
 
 ### Time
