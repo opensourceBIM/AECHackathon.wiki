@@ -43,3 +43,4 @@ Oh, and yes... it's free.
 * Rick Klooster; rick@futureinsight.nl; how to really apply BIM server & related tools to setup an city wide BIM ecosystem tightly related to a 3D city model which is being showed in WebGL using the Cesium framework.
 * Jakko Heinen; jakkoheinen@gmail.com; How to use an ifcviewer as a dialog in your code.
 * Remco Balvert; rbalvert@gmail.com; How to merge large ifc models.
+* Veljko Petrovic; designlabz@gmail.com; How to contribute when tied by the NDA.
