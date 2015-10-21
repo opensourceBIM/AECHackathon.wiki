@@ -16,6 +16,7 @@ When you come out of the elevators, take the right door. After going through tha
 
 ### Time
 Ruben (BIMserver), Thomas (IfcOpenShell) and Léon (serving coffee) will be there from 15.00 hours on. Join whenever you want. Not sure how long we will stay, because we will join the beer drinking event from www.aechack.nl afterwards.
+- a small request by AEChack organisation: We need to move chairs from Vertigo building to the Gaslab. If a few people could help us get chairs to the building next door after the session but before drinking beer ;-) this would be very much appreciated!
 
 ### Registration
 When you plan to attend, please put your name, e-mail and summary of your question(s) on this page.
@@ -41,4 +42,4 @@ Oh, and yes... it's free.
 * Mohamad Alamili; mohamad@sysunite.com; meeting any participants of the AECHack the following day
 * Rick Klooster; rick@futureinsight.nl; how to really apply BIM server & related tools to setup an city wide BIM ecosystem tightly related to a 3D city model which is being showed in WebGL using the Cesium framework.
 * Jakko Heinen; jakkoheinen@gmail.com; How to use an ifcviewer as a dialog in your code.
-* Remco Balvert; rbalvert@gmail.com; How to merge lage ifc models.
+* Remco Balvert; rbalvert@gmail.com; How to merge large ifc models.
