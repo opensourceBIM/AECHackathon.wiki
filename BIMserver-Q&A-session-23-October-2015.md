@@ -45,3 +45,5 @@ Oh, and yes... it's free.
 * Remco Balvert; rbalvert@gmail.com; How to merge large ifc models.
 * Veljko Petrovic; designlabz@gmail.com; How to contribute when tied by the NDA.
 * Petar Andreev; petar.andreev@conject.com; Chatting about BIM server.
+* Lawri van Buël; lawri@040lab.com; Bimserver as a Hosted application.
+* Floris van Geel; floris@040lab.com; Bimserver, Roadmap and Future plans.
