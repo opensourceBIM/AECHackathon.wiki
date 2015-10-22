@@ -44,3 +44,4 @@ Oh, and yes... it's free.
 * Jakko Heinen; jakkoheinen@gmail.com; How to use an ifcviewer as a dialog in your code.
 * Remco Balvert; rbalvert@gmail.com; How to merge large ifc models.
 * Veljko Petrovic; designlabz@gmail.com; How to contribute when tied by the NDA.
+* Petar Andreev; petar.andreev@conject.com; Chatting about BIM server.
