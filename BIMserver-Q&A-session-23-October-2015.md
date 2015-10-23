@@ -47,4 +47,4 @@ Oh, and yes... it's free.
 * Petar Andreev; petar.andreev@conject.com; Chatting about BIM server.
 * Lawri van Buël; lawri@040lab.com; Bimserver as a Hosted application.
 * Floris van Geel; floris@040lab.com; Bimserver, Roadmap and Future plans.
-* BIMscript/Jenca; johnegan@bimscript.com; How we can integarate version control and model diffrentiation algorithms between model check-ins. Also, how to ensure the technology stack is adaptive enough for the unknown future.
+* BIMscript/Jenca; johnegan@bimscript.com; How we can integrate version control and model differentiation algorithms between model check-ins. Also, how to ensure the technology stack is adaptive enough for the unknown future.
